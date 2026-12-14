@@ -86,6 +86,35 @@ td:nth-child(3) {
     margin: 6px 0;
     font-size: 14px;
 }
+ .bolletje {
+    display: inline-block;
+    width: 16px;
+    height: 16px;
+    border-radius: 50%;
+    margin-right: 10px;
+    vertical-align: middle;
+    border: 1px solid #999;
+}
+
+.bolletje.groen {
+    background-color: #d4edda;
+}
+
+.bolletje.geel {
+    background-color: #fff3cd;
+}
+
+.bolletje.rood {
+    background-color: #f8d7da;
+}
+
+.bolletje.grijs {
+    background-color: #eeeeee;
+}
+
+.bolletje.verouderd {
+    background-color: #dddddd;
+}   
 </style>
 
 </head>
@@ -120,13 +149,30 @@ Automatische verversing iedere 60 seconden
 
     <strong>Legenda beschikbaarheid</strong>
 
-    <p>🟢 Groen: 50% of meer vrij</p>
+    <p>
+        <span class="bolletje groen"></span>
+        Groen: 50% of meer vrij
+    </p>
 
-    <p>🟠 Oranje: 20% tot minder dan 50% vrij</p>
+    <p>
+        <span class="bolletje geel"></span>
+        Geel: 20% tot minder dan 50% vrij
+    </p>
 
-    <p>🔴 Rood: minder dan 20% vrij</p>
+    <p>
+        <span class="bolletje rood"></span>
+        Rood: minder dan 20% vrij
+    </p>
 
-    <p>⚪ Grijs: gegevens onbekend</p>
+    <p>
+        <span class="bolletje grijs"></span>
+        Grijs: gegevens onbekend
+    </p>
+
+    <p>
+        <span class="bolletje verouderd"></span>
+        Mogelijk verouderd: 30 minuten ongewijzigd
+    </p>
 
 </div>
 <h2>P+R-terreinen</h2>
