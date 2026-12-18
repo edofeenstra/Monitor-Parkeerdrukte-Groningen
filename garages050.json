@@ -1,27 +1,27 @@
 {
-  "timestamp": "2026-12-18 09:22:59",
+  "timestamp": "2026-12-18 10:08:54",
   "garages": [
     {
       "naam": "Forum",
-      "vrij": 222,
+      "vrij": 157,
       "capaciteit": 382,
       "status": "Beschikbaar"
     },
     {
       "naam": "Damsterdiep",
-      "vrij": 336,
+      "vrij": 304,
       "capaciteit": 508,
       "status": "Beschikbaar"
     },
     {
       "naam": "Boterdiep",
-      "vrij": 336,
+      "vrij": 296,
       "capaciteit": 940,
       "status": "Beschikbaar"
     },
     {
       "naam": "Circus",
-      "vrij": 132,
+      "vrij": 124,
       "capaciteit": 300,
       "status": "Beschikbaar"
     }
