@@ -111,7 +111,56 @@ td:nth-child(3) {
 .bolletje.grijs {
     background-color: #eeeeee;
 }
+/* Navigatieknoppen */
 
+.dashboard-knoppen {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+    margin: 20px 0 30px;
+}
+
+.dashboard-knop {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    padding: 13px 22px;
+    border-radius: 10px;
+    color: white;
+    text-decoration: none;
+    font-weight: 600;
+    font-size: 15px;
+    transition: background-color 0.2s, transform 0.2s;
+}
+
+.dashboard-knop.analyse {
+    background: #165c9a;
+}
+
+.dashboard-knop.github {
+    background: #24292f;
+}
+
+.dashboard-knop.analyse:hover {
+    background: #104675;
+    transform: translateY(-2px);
+}
+
+.dashboard-knop.github:hover {
+    background: #404b57;
+    transform: translateY(-2px);
+}
+
+.dashboard-knop:focus-visible {
+    outline: 3px solid #f2aa34;
+    outline-offset: 3px;
+}
+
+@media (max-width: 480px) {
+    .dashboard-knop {
+        width: 100%;
+    }
+}
 </style>
 
 </head>
@@ -119,38 +168,22 @@ td:nth-child(3) {
 <body>
 
 <h1>Monitor Parkeerdrukte Groningen</h1>
-<p>
+
+<div class="dashboard-knoppen">
+
+    <a href="analyse.html" class="dashboard-knop analyse">
+        📊 Parkeeranalyse
+    </a>
+
     <a href="https://github.com/edofeenstra/winterwelvaart-pr-monitor"
        target="_blank"
        rel="noopener noreferrer"
-       style="
-           display:inline-block;
-           background:#24292f;
-           color:white;
-           padding:12px 20px;
-           border-radius:8px;
-           text-decoration:none;
-           font-weight:bold;
-           margin:10px 0;
-       ">
+       class="dashboard-knop github">
         📁 GitHub-repository
     </a>
-</p>
-<p>
-    <a href="analyse.html"
-       style="
-           display:inline-block;
-           background:#165c9a;
-           color:white;
-           padding:12px 20px;
-           border-radius:8px;
-           text-decoration:none;
-           font-weight:bold;
-           margin:15px 0;
-       ">
-        📊 Bekijk parkeeranalyse
-    </a>
-</p>
+
+</div>
+
 <p>
 Laatste update:
 <span id="update">...</span>
